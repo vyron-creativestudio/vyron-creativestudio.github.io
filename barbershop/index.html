@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Black &amp; White Barber Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: kernig, selbstbewusst, Barbershop-Handwerk
+   IDEA: ein Schaufenster in Schwarz-Weiß, die Barber-Stange als einziges Farbsignal
+   PICTURE: großer gezeichneter Barber-Stuhl im Spot, drehende Stange daneben
+   COLOUR+TYPE: Schwarz/Weiß, Rot+Blau nur in der Stange; Bebas Neue + Inter
+   LAYOUT: Hero als Bühne, dann Leistungen, Stimmen, Zeiten, Kontakt */
+:root{--bk:#0b0b0c;--wh:#f4f3f0;--mid:#1a1a1c;--line:#2c2c30;--mut:#a5a39d;--red:#d62828;--blue:#1d4fd8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bk);color:var(--wh);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.bar{background:var(--wh);color:var(--bk);text-align:center;font-size:13px;padding:7px 12px;font-weight:600}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:rgba(11,11,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{font-family:"Bebas Neue",Anton,Impact,sans-serif;font-size:28px;letter-spacing:1px;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--mut)}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--mut);font-weight:500;font-size:15px}
+.links a:hover{color:var(--wh)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--wh);white-space:nowrap}
+.btn.fill{background:var(--wh);color:var(--bk)}
+.btn.ghost{color:var(--wh)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,64px);padding:clamp(36px,6vw,96px) max(5vw,16px);max-width:1320px;margin:0 auto}
+h1{font-family:"Bebas Neue",Anton,Impact,sans-serif;font-weight:400;font-size:clamp(58px,9vw,124px);line-height:1.04;margin:0 0 18px;letter-spacing:.5px;text-wrap:balance}
+.lead{font-size:clamp(17px,1.6vw,20px);color:#d8d6d0;max-width:34ch;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;color:var(--mut);font-size:14px}
+.facts b{display:block;color:var(--wh);font-size:16px}
+.stage{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center}
+.stage svg{width:100%;height:100%;display:block}
+.pole-stripes{animation:slide 2.4s linear infinite}
+@keyframes slide{to{transform:translateY(-56px)}}
+@media(prefers-reduced-motion:reduce){.pole-stripes{animation:none}}
+section{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-family:"Bebas Neue",Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:1;margin:0 0 12px;letter-spacing:.5px}
+.sub{color:var(--mut);margin:0 0 36px;max-width:60ch}
+.light{background:var(--wh);color:var(--bk)}
+.light .sub{color:#55534e}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.row{display:flex;align-items:baseline;gap:14px;padding:20px 0;border-bottom:1px solid #d9d6cf}
+.row h3{margin:0;font-size:19px;font-weight:700}
+.row p{margin:4px 0 0;color:#5f5d57;font-size:15px}
+.row .dots{flex:1;border-bottom:2px dotted #b9b5ab;transform:translateY(-5px)}
+.row .pr{font-weight:700;font-size:19px;white-space:nowrap}
+.note{font-size:13px;color:#77746c;margin-top:18px}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.q{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--mid)}
+.q p{font-size:20px;margin:0 0 16px;line-height:1.45}
+.q span{color:var(--mut);font-size:14px}
+.stars{color:var(--wh);letter-spacing:3px;margin-bottom:10px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.card{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--mid)}
+.card h3{font-family:"Bebas Neue",Anton,Impact,sans-serif;font-weight:400;font-size:30px;margin:0 0 14px;letter-spacing:.5px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;white-space:nowrap;color:var(--mut)}
+.kv{margin:0 0 14px}
+.kv b{display:block;font-size:13px;color:var(--mut);font-weight:500}
+.kv a,.kv span{font-size:18px;font-weight:600;text-decoration:none}
+.final{text-align:center}
+.final h2{font-size:clamp(46px,7vw,90px)}
+.final .cta{justify-content:center;margin-top:24px}
+.final .btn.ghost{border-color:var(--bk);color:var(--bk)}
+.final .btn.fill{background:var(--bk);color:var(--wh);border-color:var(--bk)}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:18px;z-index:6;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.stage{max-width:420px;order:-1}.menu,.quotes,.split{grid-template-columns:minmax(0,1fr)}.links{display:none}}
+@media(max-width:600px){.lead{max-width:none}.btn{flex:1}.navbtn{display:none}}
+</style>
+</head>
+<body>
+<div class="bar">Entwurf von VYRON – Creativestudio · nicht öffentlich</div>
+<nav>
+  <a class="brand" href="#top">Black <span>&amp;</span> White</a>
+  <div class="links"><a href="#leistungen">Leistungen</a><a href="#stimmen">Stimmen</a><a href="#kontakt">Kontakt</a></div>
+  <a class="btn fill navbtn" href="https://wa.me/4915214543612" style="min-height:42px;padding:0 18px;font-size:15px">Termin per WhatsApp</a>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <h1>Fresh Fades.<br>Saubere Bärte.<br>Mitten in Würzburg.</h1>
+    <p class="lead">Black &amp; White Barber Shop in der Theaterstraße: Fades, Haarschnitte und Bartpflege mit Präzision. Termin per WhatsApp oder einfach vorbeikommen.</p>
+    <div class="cta">
+      <a class="btn fill" href="https://wa.me/4915214543612">Termin per WhatsApp</a>
+      <a class="btn ghost" href="tel:+4915214543612">01521 4543612</a>
+    </div>
+    <div class="facts">
+      <div><b>Theaterstraße 4</b>97070 Würzburg</div>
+      <div><b>Fade-Spezialisten</b>Skin, Low, Mid, High</div>
+    </div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 560 560">
+      <defs>
+        <radialGradient id="spot" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#3a3a3f"/><stop offset=".55" stop-color="#18181b"/><stop offset="1" stop-color="#0b0b0c"/></radialGradient>
+        <linearGradient id="leather" x1="0" x2="1"><stop offset="0" stop-color="#141416"/><stop offset=".5" stop-color="#2b2b30"/><stop offset="1" stop-color="#111113"/></linearGradient>
+        <linearGradient id="chrome" x1="0" x2="1"><stop offset="0" stop-color="#6d6d72"/><stop offset=".45" stop-color="#f2f2f2"/><stop offset="1" stop-color="#5a5a5e"/></linearGradient>
+        <clipPath id="poleclip"><rect x="452" y="96" width="44" height="250" rx="22"/></clipPath>
+      </defs>
+      <rect width="560" height="560" rx="36" fill="url(#spot)"/>
+      <ellipse cx="250" cy="470" rx="190" ry="26" fill="#000" opacity=".55"/>
+      <!-- mirror -->
+      <rect x="120" y="52" width="260" height="150" rx="75" fill="#1d1d21" stroke="#3a3a40" stroke-width="3"/>
+      
+      <!-- chair base -->
+      <rect x="232" y="380" width="36" height="70" fill="url(#chrome)"/>
+      <ellipse cx="250" cy="456" rx="92" ry="16" fill="url(#chrome)"/>
+      <!-- seat -->
+      <rect x="150" y="300" width="200" height="74" rx="22" fill="url(#leather)"/>
+      <rect x="150" y="300" width="200" height="12" rx="6" fill="#fff" opacity=".07"/>
+      <!-- backrest -->
+      <path d="M170 300 L182 170 Q250 146 318 170 L330 300 Z" fill="url(#leather)"/>
+      <path d="M190 178 Q250 160 310 178" stroke="#fff" stroke-opacity=".12" stroke-width="3" fill="none"/>
+      <g stroke="#fff" stroke-opacity=".08" stroke-width="2"><path d="M205 190 V292"/><path d="M250 180 V292"/><path d="M295 190 V292"/></g>
+      <!-- headrest -->
+      <rect x="212" y="128" width="76" height="34" rx="14" fill="url(#leather)"/>
+      <rect x="244" y="160" width="12" height="16" fill="url(#chrome)"/>
+      <!-- armrests -->
+      <rect x="120" y="262" width="62" height="20" rx="10" fill="url(#chrome)"/>
+      <rect x="318" y="262" width="62" height="20" rx="10" fill="url(#chrome)"/>
+      <rect x="136" y="280" width="12" height="34" fill="url(#chrome)"/><rect x="352" y="280" width="12" height="34" fill="url(#chrome)"/>
+      <!-- footrest -->
+      <rect x="196" y="384" width="108" height="12" rx="6" fill="url(#chrome)"/>
+      <!-- barber pole -->
+      <rect x="440" y="70" width="68" height="26" rx="10" fill="url(#chrome)"/>
+      <rect x="440" y="346" width="68" height="26" rx="10" fill="url(#chrome)"/>
+      <rect x="452" y="96" width="44" height="250" rx="22" fill="#f4f3f0"/>
+      <g clip-path="url(#poleclip)"><g class="pole-stripes">
+        <g id="st"><path d="M440 110 L520 70 L520 84 L440 124Z" fill="#d62828"/><path d="M440 138 L520 98 L520 112 L440 152Z" fill="#1d4fd8"/></g>
+        <use href="#st" y="56"/><use href="#st" y="112"/><use href="#st" y="168"/><use href="#st" y="224"/><use href="#st" y="280"/><use href="#st" y="336"/>
+      </g></g>
+      <rect x="452" y="96" width="14" height="250" rx="7" fill="#fff" opacity=".35"/>
+      <text x="40" y="520" font-family="Bebas Neue, Impact, sans-serif" font-size="30" fill="#f4f3f0" opacity=".9">BLACK &amp; WHITE · WÜRZBURG</text>
+    </svg>
+  </div>
+</header>
+
+<section class="light" id="leistungen">
+  <div class="wrap">
+    <h2>Leistungen</h2>
+    <p class="sub">Vom klassischen Haarschnitt bis zum Skin Fade. Komm vorbei oder sichere dir deinen Termin per WhatsApp.</p>
+    <div class="menu" id="menu"></div>
+    <p class="note">Preise sind Platzhalter für den Entwurf und werden mit dem Inhaber abgestimmt.</p>
+  </div>
+</section>
+
+<section id="stimmen">
+  <div class="wrap">
+    <h2>Was Kunden sagen</h2>
+    <p class="sub">Echte Bewertungen von der Facebook-Seite des Shops.</p>
+    <div class="quotes">
+      <div class="q"><div class="stars">★★★★★</div><p>„Heute das erste Mal und sehr zufrieden!“</p><span>Danny L. · Facebook</span></div>
+      <div class="q"><div class="stars">★★★★★</div><p>„This has been my go to spot for years. It's a place you can trust.“</p><span>Anthony C. · Facebook</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" style="padding-top:0">
+  <div class="wrap split">
+    <div class="card">
+      <h3>Öffnungszeiten</h3>
+      <table class="hours"><tbody id="hours"></tbody></table>
+      <p class="note" style="color:var(--mut)">Zeiten im Entwurf noch offen, werden mit dem Inhaber eingetragen.</p>
+    </div>
+    <div class="card">
+      <h3>So findest du uns</h3>
+      <p class="kv"><b>Adresse</b><a href="https://www.google.com/maps/search/?api=1&query=Theaterstra%C3%9Fe+4+97070+W%C3%BCrzburg">Theaterstraße 4, 97070 Würzburg</a></p>
+      <p class="kv"><b>Telefon &amp; WhatsApp</b><a href="tel:+4915214543612">01521 4543612</a></p>
+      <p class="kv"><b>Instagram &amp; Facebook</b><span>Black &amp; White Barber Shop</span></p>
+      <div class="cta" style="margin-top:22px"><a class="btn fill" href="https://wa.me/4915214543612">WhatsApp schreiben</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Theaterstra%C3%9Fe+4+97070+W%C3%BCrzburg">Route planen</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="light final">
+  <h2>Zeit für einen frischen Schnitt?</h2>
+  <p class="sub" style="margin:0 auto">Schreib uns kurz per WhatsApp, wann du kommen willst.</p>
+  <div class="cta"><a class="btn fill" href="https://wa.me/4915214543612">Termin per WhatsApp</a><a class="btn ghost" href="tel:+4915214543612">Anrufen</a></div>
+</section>
+
+<footer>
+  <span>© Black &amp; White Barber Shop · Theaterstraße 4 · 97070 Würzburg</span>
+  <span>Impressum · Datenschutz · Website-Entwurf von VYRON – Creativestudio</span>
+</footer>
+
+<a class="wa" href="https://wa.me/4915214543612" aria-label="WhatsApp schreiben"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const services=[
+ ['Haarschnitt','Waschen, Schneiden, Styling','ab XX €'],
+ ['Fade','Skin, Low, Mid oder High Fade','ab XX €'],
+ ['Bart trimmen','Konturen und Form','ab XX €'],
+ ['Haarschnitt + Bart','Das komplette Paket','ab XX €'],
+ ['Kinder-Haarschnitt','Bis 12 Jahre','ab XX €'],
+ ['Augenbrauen','Zupfen oder Fadentechnik','ab XX €']
+];
+document.getElementById('menu').innerHTML=services.map(s=>`<div class="row"><div><h3>${s[0]}</h3><p>${s[1]}</p></div><span class="dots"></span><span class="pr">${s[2]}</span></div>`).join('');
+const days=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
+document.getElementById('hours').innerHTML=days.map(d=>`<tr><td>${d}</td><td>folgt</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
