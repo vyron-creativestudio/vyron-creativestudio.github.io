@@ -1,111 +1,133 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>SlayMeSlim · Southfield Nail Tech</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-
-:root{--bg:#fff;--satin:#f8f2f6;--pink:#ec4f9e;--blush:#fde2f0;--berry:#24131f;--ink:#231a1f;--mut:#76666e;--line:#f1dbe6}
+/* VOICE: loud, fun, Y2K, a big-following tech with a signature style
+   IDEA: a glossy Y2K lookbook where every category is a tab with its own sets and prices
+   PICTURE: her duck nails huge in a chrome frame, marquee of categories
+   COLOUR+TYPE: hot pink, bubblegum, chrome silver, black; Anton + Space Grotesk
+   LAYOUT: poster hero, category tabs (sets + prices + photos), rules, contact */
+:root{--hot:#ff2d95;--bub:#ffd1e8;--bg:#fff5fa;--ink:#140b10;--mut:#6f5b66;--chrome:linear-gradient(135deg,#f4f4f6,#b9bcc4 40%,#ffffff 55%,#9ea2ab)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
-.bar{background:var(--berry);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
-nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px max(5vw,16px);background:rgba(255,255,255,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.logo{font-family:"Playfair Display",Lora,Georgia,serif;font-style:italic;font-size:28px;font-weight:600;color:var(--pink);text-decoration:none;white-space:nowrap}
-.logo span{font-family:Montserrat,sans-serif;font-style:normal;font-size:13px;letter-spacing:3px;color:var(--ink);margin-left:6px;font-weight:600}
-.links{display:flex;gap:22px}
-.links a{text-decoration:none;color:var(--mut);font-weight:500;font-size:15px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--pink);white-space:nowrap;font-size:15px}
-.btn.fill{background:var(--pink);color:#fff}
-.btn.ghost{color:var(--berry);border-color:var(--berry)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
-.hero{background:radial-gradient(120% 90% at 80% 20%,#fff 0,var(--satin) 60%,#ece6e9 100%)}
-.hin{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(36px,6vw,88px) max(5vw,16px)}
-.kick{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--berry);font-weight:600;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
-.name{font-family:"Playfair Display",Lora,Georgia,serif;font-style:italic;font-weight:600;color:var(--pink);font-size:clamp(58px,8vw,104px);line-height:.95;margin:0}
-h1{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(26px,3vw,38px);line-height:1.15;letter-spacing:-.5px;margin:6px 0 16px}
-.lead{font-size:clamp(16px,1.4vw,18px);color:var(--mut);max-width:40ch;margin:0 0 26px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:var(--mut)}
-.facts b{display:block;color:var(--ink);font-size:15px}
-.hphoto{position:relative;min-height:520px}
-.hphoto img{position:absolute;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px -20px rgba(109,29,67,.35)}
-.hphoto .p1{right:0;top:0;width:72%;aspect-ratio:4/5}
-.hphoto .p2{left:0;bottom:0;width:46%;aspect-ratio:4/5;border:8px solid #fff}
-.badge{position:absolute;right:6%;bottom:6%;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px -12px rgba(0,0,0,.25)}
-.badge b{display:block;font-size:15px}.badge span{font-size:13px;color:var(--mut)}
-.ghead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;display:block;transition:transform .3s}
-.gal img:hover{transform:scale(1.02)}
-.mbar{display:none}
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:7px 12px}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px max(5vw,16px);background:var(--hot);color:#fff}
+.logo{font-family:Anton,Impact,sans-serif;font-size:28px;letter-spacing:1px;text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:22px}.links a{text-decoration:none;font-weight:700;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap;border:2.5px solid var(--ink);font-size:15px;box-shadow:4px 4px 0 var(--ink)}
+.btn.fill{background:var(--hot);color:#fff}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.white{background:#fff;color:var(--ink);box-shadow:none;border-color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero{max-width:1260px;margin:0 auto;padding:clamp(30px,5vw,70px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.pill{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(60px,10vw,138px);line-height:.9;margin:16px 0 18px;text-transform:uppercase}
+h1 span{color:var(--hot);-webkit-text-stroke:2px var(--ink)}
+.lead{font-size:clamp(16px,1.5vw,19px);color:var(--mut);max-width:40ch;margin:0 0 26px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.chromeframe{padding:12px;border-radius:34px;background:var(--chrome);box-shadow:0 30px 60px -26px rgba(120,0,60,.45);transform:rotate(2deg)}
+.chromeframe img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;display:block}
+.marq{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;font-family:Anton,Impact,sans-serif;font-size:26px;letter-spacing:1px;padding:12px 0}
+.marq span{display:inline-block;padding-left:100%;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.marq span{animation:none;padding-left:16px}}
 section{padding:clamp(48px,7vw,96px) max(5vw,16px)}
-.wrap{max-width:1120px;margin:0 auto}
-h2{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.5px;color:var(--ink);margin:0 0 10px}
-h2::after{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--pink);margin-top:14px}
-.sub{color:var(--mut);margin:0 0 32px;max-width:58ch}
-.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
-.row{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
-.row h3{margin:0;font-size:18px}
-.row p{margin:3px 0 0;font-size:14px;color:var(--mut)}
-.dots{flex:1;border-bottom:2px dotted #e8b9cf;transform:translateY(-5px)}
-.pr{font-weight:700;white-space:nowrap;color:var(--berry)}
-.note{font-size:13px;color:var(--mut);margin-top:14px}
-.satin{background:var(--satin)}
-.pay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.pc{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px}
-.pc .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--berry);background:var(--blush);padding:5px 12px;border-radius:999px}
-.pc h3{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.2px;margin:14px 0 6px}
-.pc p{margin:0 0 18px;color:var(--mut)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.chip{border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:600;font-size:14px;background:#fff}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
-.st{display:flex;gap:14px;align-items:flex-start}
-.st span{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--pink);color:#fff;font-weight:700}
-.st b{display:block}
-.st p{margin:2px 0 0;color:var(--mut);font-size:15px}
-.pol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.po{border:1px solid var(--line);border-radius:24px;padding:28px;background:#fff}
-.po svg{width:44px;height:44px}
-.po h3{font-family:Montserrat,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.2px;margin:10px 0 6px}
-.po p{margin:0;color:var(--mut);font-size:15px}
-.list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
-.li{border:1.5px solid var(--ink);border-radius:12px;padding:12px;text-align:center;font-weight:600;font-size:13px;letter-spacing:.5px;text-transform:uppercase}
-.visit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.vc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px}
-.vc h3{font-family:"Playfair Display",Lora,Georgia,serif;font-style:italic;color:var(--pink);font-size:30px;margin:0 0 12px}
-.vc table{width:100%;border-collapse:collapse;font-size:15px}
-.vc td{padding:6px 0;border-bottom:1px solid var(--line)}
-.vc td:last-child{text-align:right;white-space:nowrap;color:var(--mut)}
-.vc p{margin:0 0 10px}
-.vc a{font-weight:600;text-decoration:none}
-.final{text-align:center;background:var(--berry);color:#fff}
-.final .name{color:#fff;font-size:clamp(46px,6vw,76px)}
-.final p{color:#f6cfe0;margin:12px auto 26px}
-.final .cta{justify-content:center}
-.final .btn.fill{background:var(--pink);border-color:var(--pink)}
-.final .btn.ghost{color:#fff;border-color:#fff}
+.wrap{max-width:1140px;margin:0 auto}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,6vw,72px);line-height:.95;margin:0 0 10px;text-transform:uppercase}
+.sub{color:var(--mut);margin:0 0 26px;max-width:58ch}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:#fff;font:700 15px "Space Grotesk",sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--hot);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;background:#fff;border:2.5px solid var(--ink);border-radius:28px;padding:clamp(18px,3vw,32px);box-shadow:8px 8px 0 var(--ink)}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:start}
+.pics img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.list .row{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:2px dotted #f3b3d3}
+.list .row b{font-size:17px}
+.list .row span{font-family:Anton,Impact,sans-serif;font-size:24px;color:var(--hot);white-space:nowrap}
+.list h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;margin:0 0 4px;text-transform:uppercase}
+.list p.hint{color:var(--mut);margin:0 0 6px;font-size:15px}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.r{background:var(--bub);border:2.5px solid var(--ink);border-radius:24px;padding:24px}
+.r b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:28px;text-transform:uppercase;display:block}
+.r p{margin:6px 0 0}
+.pay{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.pay span{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;font-weight:700}
+.end{background:var(--hot);color:#fff;text-align:center}
+.end h2{font-size:clamp(46px,8vw,110px)}
+.end p{margin:0 auto 24px;color:#ffe3f1}
+.end .cta{justify-content:center}
 footer{padding:24px max(5vw,16px);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--mut);font-size:13px}
-@media(max-width:860px){.hin{grid-template-columns:minmax(0,1fr)}.hphoto{order:-1;min-height:0;aspect-ratio:1/1;width:100%}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.menu,.pay,.pol,.visit,.steps{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}}
-@media(max-width:600px){.btn{flex:1}.navbtn{display:none}.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;gap:8px;background:#fff;padding:8px;border-radius:999px;box-shadow:0 12px 30px -8px rgba(0,0,0,.3)}.mbar .btn{min-height:44px}body{padding-bottom:76px}}
-</style></head><body>
+.mbar{display:none}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.chromeframe{order:-1;max-width:400px;justify-self:center}.panel{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:minmax(0,1fr)}.links{display:none}}
+@media(max-width:600px){.btn{flex:1}.navbtn{display:none}.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;gap:8px;background:#fff;border:2px solid var(--ink);padding:8px;border-radius:999px}.mbar .btn{min-height:44px;box-shadow:none}body{padding-bottom:78px}}
+</style>
+</head>
+<body>
 <div class="bar">Website concept by VYRON Creativestudio · private preview</div>
-<nav><a class="logo" href="#top">Slim<span>THE SLIM WAY</span></a>
-<div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#book">Book &amp; Pay</a><a href="#policies">Policies</a><a href="#visit">Visit</a></div>
-<a class="btn fill navbtn" href="https://theslimway.as.me" style="min-height:42px;padding:0 20px">Book now</a></nav>
-<header class="hero" id="top"><div class="hin"><div>
-<span class="kick">Books are open</span><p class="name">Slim</p><h1>Duck nails, frenchies &amp; freestyle, the Slim Way</h1><p class="lead">Detroit nail tech in Southfield. Inspo sets, duck nails and nails + toes combos, booked in under a minute.</p>
-<div class="cta"><a class="btn fill" href="https://theslimway.as.me">Book now</a><a class="btn ghost" href="https://www.instagram.com/slaymeslim/">See my work</a></div>
-<div class="facts"><div><b>Sets from $65</b>Basic to Slim Way</div><div><b>Cash or tap pay</b>For the balance</div><div><b>Southfield, MI</b>Address sent day before</div></div></div>
-<div class="hphoto"><img class="p1" src="img/s4.jpg" alt="Nail set"><img class="p2" src="img/s2.jpg" alt="Nail set"><div class="badge"><b>Southfield, MI</b><span>Detroit nail tech</span></div></div>
-</div></header>
-<section id="work"><div class="wrap"><div class="ghead"><div><h2>Recent sets</h2><p class="sub" style="margin:0">Fresh from the chair. More on Instagram.</p></div><a class="btn ghost" href="https://www.instagram.com/slaymeslim/">@slaymeslim</a></div><div class="gal"><img src="img/s1.jpg" alt="Nail set by SlayMeSlim"><img src="img/s2.jpg" alt="Nail set by SlayMeSlim"><img src="img/s3.jpg" alt="Nail set by SlayMeSlim"><img src="img/s4.jpg" alt="Nail set by SlayMeSlim"><img src="img/s5.jpg" alt="Nail set by SlayMeSlim"><img src="img/s6.jpg" alt="Nail set by SlayMeSlim"><img src="img/s7.jpg" alt="Nail set by SlayMeSlim"><img src="img/s8.jpg" alt="Nail set by SlayMeSlim"><img src="img/s1.jpg" alt="Nail set by SlayMeSlim"></div></div></section>
-<section id="services" class="satin"><div class="wrap"><h2>Services</h2><p class="sub">Not sure what to book? Every category shows matching sets, so clients pick the right one the first time.</p><div class="menu"><div class="row"><div><h3>Basic set</h3><p>Clean and simple</p></div><span class="dots"></span><span class="pr">$65</span></div><div class="row"><div><h3>Slimway Shorties 2.0</h3><p>Short and cute</p></div><span class="dots"></span><span class="pr">$75</span></div><div class="row"><div><h3>French tips</h3><p>V-cut or smile line</p></div><span class="dots"></span><span class="pr">$75</span></div><div class="row"><div><h3>Short freestyle</h3><p>Hand-picked art</p></div><span class="dots"></span><span class="pr">$85</span></div><div class="row"><div><h3>Inspo full set</h3><p>Bring your inspo</p></div><span class="dots"></span><span class="pr">$100</span></div><div class="row"><div><h3>The Slim Way duck nails</h3><p>The signature set</p></div><span class="dots"></span><span class="pr">$115</span></div><div class="row"><div><h3>Bling frenchies</h3><p>French with stones</p></div><span class="dots"></span><span class="pr">$115</span></div><div class="row"><div><h3>Inspo nails + toes</h3><p>Full combo</p></div><span class="dots"></span><span class="pr">$195</span></div></div><p class="note">Prices taken from your current booking page. All 30+ services stay bookable, sorted into clear categories.</p></div></section>
-<section id="book"><div class="wrap"><h2>Book &amp; pay in one place</h2><p class="sub">Right now clients scroll through 30+ services in one list. Here they browse by category, see matching sets and book the right one.</p><div class="pay"><div class="pc"><span class="tag">Online, when you book</span><h3>Choose by category</h3><p>Sets, duck nails, frenchies, overlays, refills and nails + toes, each with photos.</p><div class="chips"><span class="chip">Sets</span><span class="chip">Duck nails</span><span class="chip">Frenchies</span><span class="chip">Nails + toes</span><span class="chip">Refills</span></div><a class="btn fill" href="https://theslimway.as.me">Book now</a></div><div class="pc"><span class="tag">At your appointment</span><h3>Remaining balance</h3><p>Cash or tap pay only. Tap pay includes a small fee.</p><div class="chips"><span class="chip">Cash</span><span class="chip">Tap pay</span></div><a class="btn ghost" href="sms:+12489284244">Text (248) 928-4244</a></div></div><div class="steps"><div class="st"><span>1</span><div><b>Book your set</b><p>Pick a category and time.</p></div></div><div class="st"><span>2</span><div><b>Confirm the day before</b><p>Reply to the text to keep your spot.</p></div></div><div class="st"><span>3</span><div><b>Come in and relax</b><p>Location sent with your confirmation.</p></div></div></div><p class="note">Booking buttons connect straight to your existing booking page.</p></div></section>
-<section id="policies" class="satin"><div class="wrap"><h2>Booking policies</h2><p class="sub">So every appointment runs smoothly.</p><div class="pol"><div class="po" style="color:var(--pink)"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3"><rect x="6" y="9" width="32" height="29" rx="5"/><path d="M6 17h32M15 5v8M29 5v8M17 23l10 10M27 23 17 33"/></svg><h3 style="color:var(--ink)">Confirmation</h3><p>You get a text the day before with location and balance. A reply is required, or the appointment is canceled.</p></div><div class="po" style="color:var(--pink)"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3"><rect x="5" y="11" width="34" height="23" rx="4"/><path d="M5 18h34M11 27h8"/></svg><h3 style="color:var(--ink)">Late policy</h3><p>10 minute grace period. At 15 minutes there is a $10 late fee, after that the appointment is canceled.</p></div><div class="po" style="color:var(--pink)"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3"><circle cx="22" cy="22" r="16"/><path d="M22 13v10l7 4"/></svg><h3 style="color:var(--ink)">No shows</h3><p>No show without communication means a 100% card charge and no future bookings.</p></div></div><div class="list"><div class="li">Book the right service</div><div class="li">Reply to confirm</div><div class="li">Arrive on time</div><div class="li">Cash or tap pay</div></div></div></section>
-<section id="visit"><div class="wrap visit"><div class="vc"><h3>Hours</h3><p>By appointment<br><span style='color:var(--mut)'>Books open monthly</span></p></div><div class="vc"><h3>Location</h3><p>Southfield, Michigan<br><span style='color:var(--mut)'>Address sent the day before</span></p></div><div class="vc"><h3>Contact</h3><p><a href='sms:+12489284244'>(248) 928-4244</a></p><p><a href='https://www.instagram.com/slaymeslim/'>@slaymeslim</a></p></div></div></section>
-<section class="final"><p class="name">Get slayed the Slim Way</p><p>Tag me in your pictures, I love seeing them.</p><div class="cta"><a class="btn fill" href="https://theslimway.as.me">Book now</a><a class="btn ghost" href="https://www.instagram.com/slaymeslim/">@slaymeslim</a></div></section>
-<div class="mbar"><a class="btn fill" href="https://theslimway.as.me">Book now</a><a class="btn ghost" href="sms:+12489284244">Text</a></div>
-<footer><span>© SlayMeSlim · Southfield, Michigan</span><span>Website concept by VYRON Creativestudio</span></footer>
-</body></html>
+<nav><a class="logo" href="#top">SLAYMESLIM</a><div class="links"><a href="#menu">Menu</a><a href="#rules">Rules</a><a href="#contact">Contact</a></div><a class="btn white navbtn" href="https://theslimway.as.me" style="min-height:42px;padding:0 20px">Book now</a></nav>
+
+<header class="hero" id="top">
+  <div>
+    <span class="pill">Detroit nail tech · Southfield, MI</span>
+    <h1>Get slayed<br><span>the Slim Way</span></h1>
+    <p class="lead">Duck nails, bling frenchies, freestyle and nails + toes combos. Pick your category, see the sets, book the right one in under a minute.</p>
+    <div class="cta"><a class="btn fill" href="#menu">Find your set</a><a class="btn ghost" href="https://theslimway.as.me">Book now</a></div>
+  </div>
+  <div class="chromeframe"><img src="img/s4.jpg" alt="Pink set with black bows"></div>
+</header>
+
+<div class="marq" aria-hidden="true"><span>SETS ✦ DUCK NAILZ ✦ FRENCHIES ✦ FREESTYLE ✦ NAILS + TOES ✦ OVERLAYS ✦ REFILLS ✦ SETS ✦ DUCK NAILZ ✦ FRENCHIES ✦ FREESTYLE ✦</span></div>
+
+<section id="menu"><div class="wrap">
+  <h2>Pick your vibe</h2>
+  <p class="sub">30+ services, sorted so clients book the right one the first time. Tap a category.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" id="panel" role="tabpanel"></div>
+  <p class="note">Prices from your current booking page. Every service stays bookable online.</p>
+</div></section>
+
+<section id="rules" style="padding-top:0"><div class="wrap">
+  <h2>The rules</h2><p class="sub">So everybody gets their full appointment.</p>
+  <div class="rules">
+    <div class="r"><b>Confirm it</b><p>You get a text the day before with the location and your balance. Reply to confirm, or the spot is released.</p></div>
+    <div class="r"><b>Be on time</b><p>10 minute grace period. At 15 minutes a $10 late fee, after that the appointment is canceled.</p></div>
+    <div class="r"><b>No shows</b><p>No show without communication means a 100% card charge and no future bookings.</p></div>
+  </div>
+  <div class="pay"><span>Balance: cash</span><span>or tap pay (small fee)</span></div>
+</div></section>
+
+<section class="end" id="contact"><h2>Books are open</h2><p>Southfield, Michigan · Address sent with your confirmation text</p><div class="cta"><a class="btn white" href="https://theslimway.as.me">Book now</a><a class="btn ghost" href="sms:+12489284244">Text (248) 928-4244</a></div></section>
+
+<div class="mbar"><a class="btn fill" href="https://theslimway.as.me">Book now</a><a class="btn ghost" href="#menu">Menu</a></div>
+<footer><span>© SlayMeSlim · Southfield, Michigan · @slaymeslim</span><span>Website concept by VYRON Creativestudio</span></footer>
+<script>
+{
+const C={
+ 'Sets':{hint:'Your classic full sets.',img:['s1.jpg','s7.jpg'],rows:[['Active set','$50'],['Basic set','$65'],['Slimway Shorties 2.0','$75'],['Short inspo','$85'],['Inspo full set','$100'],['The Slim Way','$100']]},
+ 'Duck nailz':{hint:'The signature flare.',img:['s2.jpg','s3.jpg'],rows:[['Short inspo duck nails','$100'],['Inspo duck nailz','$100'],['The Slim Way duck nailz','$115']]},
+ 'Frenchies':{hint:'V-cut, smile line or full bling.',img:['s6.jpg','s8.jpg'],rows:[['French tips (V-cut or smile line)','$75'],['Bling frenchies','$115']]},
+ 'Freestyle':{hint:'Let Slim cook.',img:['s5.jpg','s4.jpg'],rows:[['Short freestyle','$85'],['Simple freestyle','$100'],['Birthday freestyle','$125']]},
+ 'Nails + toes':{hint:'Matching hands and feet.',img:['s7.jpg','s1.jpg'],rows:[['Active set + basic toes','$150'],['French tip nails + toes','$165'],['Short inspo nails + toes','$175'],['Inspo nails + toes','$195'],['SlimWay nails + toes','$200']]},
+ 'Overlays & refills':{hint:'Keep them fresh.',img:['s3.jpg','s6.jpg'],rows:[['Short nail refill (no designs)','$55'],['Overlay','$75'],['Inspo overlay','$85'],['Freestyle overlay','$85']]}
+};
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+const keys=Object.keys(C);
+tabs.innerHTML=keys.map((k,i)=>`<button class="tab" role="tab" id="t${i}" aria-selected="${i==0}">${k}</button>`).join('');
+function show(i){const k=keys[i],c=C[k];[...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j==i));
+panel.innerHTML=`<div class="pics">${c.img.map(s=>`<img src="img/${s}" alt="${k} example">`).join('')}</div><div class="list"><h3>${k}</h3><p class="hint">${c.hint}</p>${c.rows.map(r=>`<div class="row"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}<div class="cta" style="margin-top:20px"><a class="btn fill" href="https://theslimway.as.me">Book ${k.toLowerCase()}</a></div></div>`;}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)show([...tabs.children].indexOf(b))});
+tabs.addEventListener('keydown',e=>{const i=[...tabs.children].indexOf(document.activeElement);if(i<0)return;if(e.key=='ArrowRight'){const n=(i+1)%keys.length;tabs.children[n].focus();show(n)}if(e.key=='ArrowLeft'){const n=(i-1+keys.length)%keys.length;tabs.children[n].focus();show(n)}});
+show(0);
+}
+</script>
+</body>
+</html>
