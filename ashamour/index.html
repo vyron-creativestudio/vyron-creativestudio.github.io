@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ash Amour Braids · Southfield, MI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efeeea;--ink:#0e0e10;--blue:#2d5bff;--lime:#d6ff3a;--grey:#d8d6d0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Archivo',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.pv{background:var(--ink);color:#fff;font-size:12px;text-align:center;padding:7px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;border-bottom:2px solid var(--ink);background:var(--bg);position:sticky;top:0;z-index:10}
+.logo{font-family:'Archivo Black';font-size:20px;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--blue)}
+nav .links{display:flex;gap:28px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+nav .links a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;text-decoration:none;padding:14px 22px;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.05em;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:.15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.lime{background:var(--lime);color:var(--ink)}
+.hero{padding:50px 5vw 0;position:relative}
+.hero h1{font-family:'Archivo Black';font-size:clamp(64px,15vw,220px);line-height:.82;letter-spacing:-.04em;text-transform:uppercase}
+.hero h1 .o{-webkit-text-stroke:2px var(--ink);color:transparent}
+.hero h1 .bf{display:inline-block;font-size:.5em;vertical-align:middle;animation:fl 3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px) rotate(8deg)}}
+.hrow{display:grid;grid-template-columns:1fr 1.4fr;gap:4vw;margin-top:34px;align-items:end}
+.hrow p{font-size:18px;line-height:1.5;max-width:420px;margin-bottom:22px}
+.stats{display:flex;gap:30px;margin-top:26px}
+.stats b{font-family:'Archivo Black';font-size:34px;display:block}
+.stats small{font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.strip div{aspect-ratio:3/4;border:2px solid var(--ink);overflow:hidden}
+.strip div:nth-child(2){transform:translateY(-40px)}
+.ticker{background:var(--ink);color:var(--lime);overflow:hidden;white-space:nowrap;padding:16px 0;margin-top:60px;font-family:'Archivo Black';font-size:22px;text-transform:uppercase}
+.ticker span{display:inline-block;animation:tk 22s linear infinite;padding-right:40px}
+@keyframes tk{to{transform:translateX(-50%)}}
+.sec{padding:90px 5vw}
+.sec h2{font-family:'Archivo Black';font-size:clamp(40px,7vw,96px);line-height:.9;text-transform:uppercase;letter-spacing:-.03em;margin-bottom:40px}
+.sec h2 span{color:var(--blue)}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.svc h3{font-family:'Archivo Black';text-transform:uppercase;font-size:22px;padding:10px 0;border-bottom:4px solid var(--ink);margin-bottom:6px;display:flex;justify-content:space-between}
+.svc h3 small{font-family:'Archivo';font-size:12px;background:var(--lime);padding:4px 8px;align-self:center}
+.item{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid #bdbab2;gap:14px}
+.item b{font-weight:700;font-size:17px}
+.item small{display:block;font-size:13px;color:#555}
+.item .pr{font-family:'Archivo Black';font-size:20px;white-space:nowrap}
+.note{margin-top:22px;font-size:14px;color:#444}
+.gal{background:var(--ink);color:#fff}
+.gal h2 span{color:var(--lime)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:180px;gap:10px}
+.grid div{overflow:hidden;border:2px solid #fff}
+.g1{grid-column:span 2;grid-row:span 2}.g2{grid-column:span 2;grid-row:span 2}.g3{grid-column:span 2;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 2}.g5{grid-column:span 3;grid-row:span 2}
+.book{display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:center}
+.box{border:2px solid var(--ink);background:#fff;padding:30px;box-shadow:8px 8px 0 var(--blue)}
+.box h3{font-family:'Archivo Black';text-transform:uppercase;font-size:22px;margin-bottom:12px}
+.box li{list-style:none;padding:10px 0;border-bottom:1px solid var(--grey);font-size:15px;display:flex;gap:10px}
+.box li:before{content:'🦋'}
+footer{border-top:2px solid var(--ink);padding:40px 5vw 110px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;font-size:14px}
+footer .logo{font-size:28px}
+.mbar{display:none}
+@media(max-width:860px){
+ nav .links{display:none}
+ .hrow,.svc,.book{grid-template-columns:1fr}
+ .strip div:nth-child(2){transform:none}
+ .grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+ .g1,.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 2}
+ .g5{grid-column:span 2}
+ .sec{padding:64px 5vw}
+ .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:20}
+ .mbar a{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="pv">Website concept by VYRON Creativestudio · private preview</div>
+<nav>
+ <a class="logo" href="#">ASH<span>AMOUR</span>BRAIDS</a>
+ <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#book">Book</a></div>
+ <a class="btn" href="https://booksy.com/en-us/469411_ashamourbraids_hair-salon_23597_southfield" target="_blank">Book now</a>
+</nav>
+
+<header class="hero">
+ <h1>Braids<br><span class="o">by Ash</span> <span class="bf">🦋</span></h1>
+ <div class="hrow">
+  <div>
+   <p>Stitch braids, butterfly braids, ponytails and kids' styles. Clean parts, fast hands, and a chair you'll want to come back to. Southfield, MI.</p>
+   <a class="btn" href="https://booksy.com/en-us/469411_ashamourbraids_hair-salon_23597_southfield" target="_blank">Book your spot →</a>
+   <div class="stats"><div><b>4.9★</b><small>Booksy rating</small></div><div><b>100+</b><small>Reviews</small></div><div><b>2.8K</b><small>On Instagram</small></div></div>
+  </div>
+  <div class="strip">
+   <div><img src="img/a1.jpg" alt="Zig-zag stitch braids"></div>
+   <div><img src="img/a3.jpg" alt="Red bun style"></div>
+   <div><img src="img/a2.jpg" alt="Men's stitch braids"></div>
+  </div>
+ </div>
+</header>
+
+<div class="ticker"><span>Stitch braids ✦ Butterfly braids 🦋 Doo bunz ✦ Ponytails ✦ Freestyle ✦ Kids styles ✦ Men's braids ✦ Stitch braids ✦ Butterfly braids 🦋 Doo bunz ✦ Ponytails ✦ Freestyle ✦ Kids styles ✦ Men's braids ✦ </span></div>
+
+<section class="sec" id="services">
+ <h2>The <span>menu</span></h2>
+ <div class="svc">
+  <div>
+   <h3>Styles <small>Adults</small></h3>
+   <div class="item"><div><b>6–8 Stitch braids</b><small>approx. 2h 25min</small></div><div class="pr">$100</div></div>
+   <div class="item"><div><b>Freestyle stitch braids 4–6</b><small>approx. 1h 10min</small></div><div class="pr">$100</div></div>
+   <div class="item"><div><b>4 Butterfly braids 🦋</b><small>approx. 2h 30min</small></div><div class="pr">$75</div></div>
+   <div class="item"><div><b>Ponytail high / low</b><small>approx. 1h 30min</small></div><div class="pr">$70</div></div>
+   <div class="item"><div><b>Braided pony low / high</b><small>approx. 1h 45min</small></div><div class="pr">$75</div></div>
+   <div class="item"><div><b>"Doo Bunz"</b><small>approx. 1h 45min</small></div><div class="pr">$135</div></div>
+   <div class="item"><div><b>Curls / crimps</b><small>approx. 1h</small></div><div class="pr">$50</div></div>
+  </div>
+  <div>
+   <h3>Kids <small>Little ones</small></h3>
+   <div class="item"><div><b>Kids pony</b></div><div class="pr">$50</div></div>
+   <div class="item"><div><b>Kids 2 dutches</b></div><div class="pr">$50</div></div>
+   <div class="item"><div><b>Kids 5/6 stitch braids</b></div><div class="pr">$65</div></div>
+   <div class="item"><div><b>Kids criss-cross stitch braids</b></div><div class="pr">$75</div></div>
+   <div class="item"><div><b>Kids individuals or twists</b></div><div class="pr">$80</div></div>
+   <div class="item"><div><b>Kids feed-in pony</b></div><div class="pr">$85</div></div>
+   <div class="item"><div><b>Kids large knotless / boho</b></div><div class="pr">$125</div></div>
+   <div class="item"><div><b>Kids med or boho knotless</b></div><div class="pr">$145</div></div>
+  </div>
+ </div>
+ <p class="note">Prices as listed on Booksy. Men's styles and full menu with times are on the booking page.</p>
+</section>
+
+<section class="sec gal" id="work">
+ <h2>Fresh <span>out the chair</span></h2>
+ <div class="grid">
+  <div class="g1"><img src="img/a1.jpg" alt=""></div>
+  <div class="g2"><img src="img/a5.jpg" alt=""></div>
+  <div class="g3"><img src="img/a2.jpg" alt=""></div>
+  <div class="g4"><img src="img/a4.jpg" alt=""></div>
+  <div class="g5"><img src="img/a6.jpg" alt=""></div>
+ </div>
+</section>
+
+<section class="sec" id="book">
+ <div class="book">
+  <div>
+   <h2>Lock in <span>your seat</span></h2>
+   <p style="font-size:18px;max-width:460px;margin-bottom:26px">Pick your style, choose a time that works and get a confirmation right away. No back and forth in the DMs.</p>
+   <a class="btn" href="https://booksy.com/en-us/469411_ashamourbraids_hair-salon_23597_southfield" target="_blank">Book on Booksy →</a>
+   <a class="btn lime" style="margin-left:10px" href="https://ig.me/m/ashamourbraids" target="_blank">Questions? DM</a>
+  </div>
+  <div class="box">
+   <h3>Before you come</h3>
+   <ul>
+    <li>Come with hair washed, detangled and blow-dried</li>
+    <li>Arrive on time, the chair is booked back to back</li>
+    <li>Send inspo pics with your booking</li>
+    <li>25820 Southfield Rd, Suite 111, Southfield, MI 48075</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="logo">ASH<span style="color:var(--blue)">AMOUR</span>BRAIDS</div>
+ <div>25820 Southfield Rd, Suite 111 · Southfield, MI 48075<br>Instagram <a href="https://instagram.com/ashamourbraids" target="_blank">@ashamourbraids</a></div>
+</footer>
+<div class="mbar"><a class="btn" href="https://booksy.com/en-us/469411_ashamourbraids_hair-salon_23597_southfield" target="_blank">Book now 🦋</a></div>
+</body>
+</html>
