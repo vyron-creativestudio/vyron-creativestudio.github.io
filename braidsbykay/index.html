@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Braids by Kay · Detroit Braider</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Allura&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#efe4d4;--tan:#d8c3a5;--cream:#faf6f0;--esp:#2e2219;--terra:#d9762b;--mut:#7a6656}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:var(--cream);color:var(--esp);line-height:1.6;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.pv{background:var(--esp);color:var(--sand);font-size:12px;text-align:center;padding:7px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;position:sticky;top:0;z-index:10;background:rgba(250,246,240,.94);backdrop-filter:blur(8px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:42px;height:42px;border-radius:50%;background:var(--tan);display:grid;place-items:center;font-family:'Allura';font-style:normal;font-size:24px}
+.logo b{font-family:'Allura';font-weight:400;font-size:32px;line-height:1}
+.logo b span{color:var(--terra)}
+nav .links{display:flex;gap:28px;font-size:14px}
+nav .links a{text-decoration:none}
+.btn{display:inline-block;background:var(--esp);color:var(--cream);padding:14px 26px;border-radius:6px;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.04em;transition:.2s}
+.btn:hover{background:var(--terra)}
+.btn.t{background:var(--terra)}
+.btn.o{background:transparent;color:var(--esp);border:1.5px solid var(--esp)}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:82vh}
+.hero .txt{padding:8vw 6vw;display:flex;flex-direction:column;justify-content:center;background:var(--sand)}
+.hero .kick{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.hero h1{font-family:'Cormorant Garamond';font-weight:500;font-size:clamp(48px,6.5vw,92px);line-height:.98;margin:14px 0 18px}
+.hero h1 em{color:var(--terra)}
+.hero p{font-size:17px;max-width:430px;color:#4b3a2d;margin-bottom:28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.rating{margin-top:34px;display:flex;align-items:center;gap:14px;font-size:14px}
+.rating b{font-family:'Cormorant Garamond';font-size:44px;line-height:1}
+.stars{color:var(--terra);letter-spacing:2px}
+.hero .pics{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}
+.hero .pics div:first-child{grid-row:span 2}
+.info{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--tan)}
+.info div{padding:28px 6vw;border-right:1px solid var(--tan);font-size:14px}
+.info div:last-child{border:0}
+.info b{display:block;font-family:'Cormorant Garamond';font-size:22px;font-weight:600}
+.sec{padding:96px 6vw}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.head h2{font-family:'Cormorant Garamond';font-weight:500;font-size:clamp(40px,5vw,64px);line-height:1}
+.head h2 em{color:var(--terra)}
+.head p{max-width:380px;color:var(--mut)}
+details{border-top:1px solid var(--tan)}
+details:last-of-type{border-bottom:1px solid var(--tan)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:24px 0;font-family:'Cormorant Garamond';font-size:30px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary small{font-family:'Manrope';font-size:13px;color:var(--mut);margin-left:12px}
+summary:after{content:'+';font-family:'Manrope';font-size:26px;color:var(--terra);transition:.2s}
+details[open] summary:after{transform:rotate(45deg)}
+.rows{padding:0 0 22px;display:grid;grid-template-columns:1fr 1fr;column-gap:50px}
+.r{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed #e1d2bd;font-size:15px}
+.r small{display:block;color:var(--mut);font-size:12px}
+.r .p{font-weight:700;white-space:nowrap}
+.hair{background:var(--esp);color:var(--sand)}
+.hair .head p{color:#c9b59b}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.c{border:1px solid #5a4636;border-radius:10px;padding:24px}
+.c h3{font-family:'Cormorant Garamond';font-weight:500;font-size:24px;color:#fff;margin-bottom:8px}
+.c p{font-size:14px;color:#d8c3a5}
+.c .tag{display:inline-block;margin-top:14px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.gal div{aspect-ratio:3/4;overflow:hidden;border-radius:6px}
+.gal img{transition:transform .5s}
+.gal div:hover img{transform:scale(1.06)}
+.rev{background:var(--sand)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.q{background:var(--cream);border-radius:10px;padding:30px}
+.q p{font-family:'Cormorant Garamond';font-style:italic;font-size:22px;line-height:1.3;margin:10px 0 16px}
+.q span{font-size:13px;color:var(--mut)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:11px 0;border-bottom:1px solid var(--tan)}
+td:last-child{text-align:right}
+.pol{background:var(--sand);border-radius:10px;padding:28px;margin-top:22px;font-size:15px}
+.pol b{color:var(--terra)}
+footer{background:var(--esp);color:var(--sand);padding:56px 6vw 110px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;font-size:14px}
+footer .logo b{color:var(--sand)}
+.mbar{display:none}
+@media(max-width:860px){
+ nav .links{display:none}
+ .hero,.visit{grid-template-columns:1fr}
+ .hero .pics{height:420px}
+ .info{grid-template-columns:1fr}
+ .info div{border-right:0;border-bottom:1px solid var(--tan);padding:18px 6vw}
+ .rows{grid-template-columns:1fr}
+ .cards,.quotes{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr}
+ .sec{padding:64px 6vw}
+ summary{font-size:25px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:8px}
+ .mbar a{flex:1;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="pv">Website concept by VYRON Creativestudio · private preview</div>
+<nav>
+ <a class="logo" href="#"><i>K</i><b>Braids by <span>Kay</span></b></a>
+ <div class="links"><a href="#menu">Services</a><a href="#hair">What to bring</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+ <a class="btn t" href="https://booksy.com/en-us/1032981_xbraidsbykayy_braids-locs_23796_detroit" target="_blank">Book appointment</a>
+</nav>
+
+<header class="hero">
+ <div class="txt">
+  <div class="kick">Detroit braider · open daily</div>
+  <h1>Neat parts,<br><em>soft</em> on the scalp.</h1>
+  <p>Knotless, boho, Fulani, island twists, soft locs and kids' styles by Kay. Book online in under a minute and know exactly what hair to bring.</p>
+  <div class="cta"><a class="btn" href="https://booksy.com/en-us/1032981_xbraidsbykayy_braids-locs_23796_detroit" target="_blank">See open times</a><a class="btn o" href="#menu">View prices</a></div>
+  <div class="rating"><b>4.9</b><div><div class="stars">★★★★★</div>50 reviews on Booksy</div></div>
+ </div>
+ <div class="pics">
+  <div><img src="img/y1.jpg" alt="Boho locs"></div>
+  <div><img src="img/y3.jpg" alt="Triangle part braids"></div>
+  <div><img src="img/y5.jpg" alt="Heart design braids"></div>
+ </div>
+</header>
+
+<div class="info">
+ <div><b>18200 Gilchrist</b>Detroit, MI 48235</div>
+ <div><b>Open 7 days</b>Weekday evenings & Sundays too</div>
+ <div><b>Parking + Wi-Fi</b>Get comfy for the long styles</div>
+</div>
+
+<section class="sec" id="menu">
+ <div class="head"><h2>Services <em>&amp;</em> prices</h2><p>Starting prices. Length and size can change the final price. Tap a category to open it.</p></div>
+ <details open><summary><span>Knotless braids<small>from $100</small></span></summary><div class="rows">
+  <div class="r"><div>Small knotless<small>4h 30min</small></div><span class="p">$200+</span></div>
+  <div class="r"><div>Medium knotless<small>3h 30min</small></div><span class="p">$150+</span></div>
+  <div class="r"><div>Large knotless<small>2h</small></div><span class="p">$120+</span></div>
+  <div class="r"><div>Jumbo knotless</div><span class="p">$100+</span></div>
+  <div class="r"><div>Bohemian knotless<small>3h 30min</small></div><span class="p">$160+</span></div>
+  <div class="r"><div>Bohemian knotless bob<small>3h</small></div><span class="p">$150+</span></div>
+  <div class="r"><div>Fulani braids<small>2h</small></div><span class="p">$130+</span></div>
+  <div class="r"><div>Miracle knots<small>1h 30min</small></div><span class="p">$120</span></div>
+ </div></details>
+ <details><summary><span>Box braids<small>from $80</small></span></summary><div class="rows">
+  <div class="r"><div>Small box braids</div><span class="p">$150+</span></div>
+  <div class="r"><div>Bohemian box braids</div><span class="p">$130+</span></div>
+  <div class="r"><div>Medium box braids</div><span class="p">$120+</span></div>
+  <div class="r"><div>Large box braids</div><span class="p">$100+</span></div>
+  <div class="r"><div>Jumbo box braids</div><span class="p">$80+</span></div>
+ </div></details>
+ <details><summary><span>Twists &amp; crochet<small>from $80</small></span></summary><div class="rows">
+  <div class="r"><div>Small island twists</div><span class="p">$150+</span></div>
+  <div class="r"><div>Medium island twists</div><span class="p">$120+</span></div>
+  <div class="r"><div>Large island twists</div><span class="p">$100+</span></div>
+  <div class="r"><div>Jumbo island twists</div><span class="p">$80+</span></div>
+  <div class="r"><div>Small soft locs</div><span class="p">$200+</span></div>
+  <div class="r"><div>Medium soft locs</div><span class="p">$140+</span></div>
+  <div class="r"><div>Illusion crochet</div><span class="p">$100+</span></div>
+  <div class="r"><div>Crochet style</div><span class="p">$80+</span></div>
+ </div></details>
+ <details><summary><span>Feed-ins &amp; natural<small>from $40</small></span></summary><div class="rows">
+  <div class="r"><div>2 feed-in braids</div><span class="p">$50+</span></div>
+  <div class="r"><div>5–6 stitch braids</div><span class="p">$75+</span></div>
+  <div class="r"><div>Freestyle feed-in (10–12)</div><span class="p">$80+</span></div>
+  <div class="r"><div>7–10 feed-in braids</div><span class="p">$85+</span></div>
+  <div class="r"><div>Unisex straight backs</div><span class="p">$65+</span></div>
+  <div class="r"><div>Two strand twist</div><span class="p">$80+</span></div>
+  <div class="r"><div>Unisex freestyle (natural)</div><span class="p">$80+</span></div>
+  <div class="r"><div>Foundation / wig braids</div><span class="p">$40+</span></div>
+ </div></details>
+ <details><summary><span>Kids<small>from $65</small></span></summary><div class="rows">
+  <div class="r"><div>Kids stitch braids (4–6)</div><span class="p">$65+</span></div>
+  <div class="r"><div>Kids large lemonade</div><span class="p">$65+</span></div>
+  <div class="r"><div>Kids feed-in ponytail</div><span class="p">$65+</span></div>
+  <div class="r"><div>Kids box braids</div><span class="p">$75+</span></div>
+  <div class="r"><div>Kids knotless</div><span class="p">$85+</span></div>
+ </div></details>
+</section>
+
+<section class="sec hair" id="hair">
+ <div class="head"><h2>What hair <em>to bring</em></h2><p>Hair isn't included. Here's a quick guide so you show up ready.</p></div>
+ <div class="cards">
+  <div class="c"><h3>Medium knotless</h3><p>2 packs of pre-stretched braiding hair.</p><span class="tag">Most booked</span></div>
+  <div class="c"><h3>Bohemian box braids</h3><p>2 packs pre-stretched + 1 pack curly hair.</p><span class="tag">Boho</span></div>
+  <div class="c"><h3>Medium island twists</h3><p>2 packs pre-stretched. Want curls? Add 1 pack curly hair (+$15).</p><span class="tag">Twists</span></div>
+  <div class="c"><h3>Soft locs</h3><p>Small: 6–8 packs soft locs + 2 packs spring or Cuban twist. Medium: 4–6 packs + 1 pack.</p><span class="tag">Crochet</span></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="head"><h2>Recent <em>work</em></h2><p>More on Instagram <a href="https://instagram.com/xbraidsbykayy" target="_blank">@xbraidsbykayy</a></p></div>
+ <div class="gal">
+  <div><img src="img/y1.jpg" alt=""></div><div><img src="img/y4.jpg" alt=""></div><div><img src="img/y3.jpg" alt=""></div><div><img src="img/y5.jpg" alt=""></div><div><img src="img/y2.jpg" alt=""></div>
+ </div>
+</section>
+
+<section class="sec rev" id="reviews">
+ <div class="head"><h2>Clients <em>say</em></h2><p>4.9 out of 5 from 50 verified Booksy reviews.</p></div>
+ <div class="quotes">
+  <div class="q"><div class="stars">★★★★★</div><p>"Both times I have left happy with my hair."</p><span>Destiny · Fulani braids</span></div>
+  <div class="q"><div class="stars">★★★★★</div><p>"Amazing customer service &amp; amazing results!"</p><span>Sia · Medium knotless</span></div>
+  <div class="q"><div class="stars">★★★★★</div><p>"I love my hair! She did a amazing job and was very quick."</p><span>Rachel · Medium box braids</span></div>
+ </div>
+</section>
+
+<section class="sec" id="visit">
+ <div class="visit">
+  <div>
+   <div class="head" style="margin-bottom:20px"><h2>Hours</h2></div>
+   <table>
+    <tr><td>Monday</td><td>1:00 – 7:30 pm</td></tr>
+    <tr><td>Tuesday – Thursday</td><td>9:30 am – 7:30 pm</td></tr>
+    <tr><td>Friday – Saturday</td><td>9:30 am – 8:00 pm</td></tr>
+    <tr><td>Sunday</td><td>10:00 am – 6:00 pm</td></tr>
+   </table>
+  </div>
+  <div>
+   <div class="head" style="margin-bottom:20px"><h2>Good to <em>know</em></h2></div>
+   <div class="pol"><b>Late fee:</b> $15 after 15 minutes.<br><b>After 25 minutes</b> the appointment is cancelled.<br><b>Address:</b> 18200 Gilchrist, Detroit, MI 48235</div>
+   <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn t" href="https://booksy.com/en-us/1032981_xbraidsbykayy_braids-locs_23796_detroit" target="_blank">Book on Booksy</a><a class="btn o" href="https://maps.google.com/?q=18200+Gilchrist+Detroit+MI+48235" target="_blank">Directions</a></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <a class="logo" href="#"><i>K</i><b>Braids by <span>Kay</span></b></a>
+ <div>18200 Gilchrist · Detroit, MI 48235<br>Instagram <a href="https://instagram.com/xbraidsbykayy" target="_blank">@xbraidsbykayy</a></div>
+</footer>
+<div class="mbar"><a class="btn t" href="https://booksy.com/en-us/1032981_xbraidsbykayy_braids-locs_23796_detroit" target="_blank">Book</a><a class="btn" href="#menu">Prices</a></div>
+</body>
+</html>
